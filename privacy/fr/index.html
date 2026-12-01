@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Politique de confidentialité · Nocklight</title>
-<meta name="description" content="Nocklight ne recueille aucune donnée. Aucun compte, aucune analytique, aucune publicité, aucun pistage.">
+<meta name="description" content="Nocklight ne recueille rien, sauf si vous activez les alertes d'amis. Aucun compte, aucune analytique, aucune publicité, aucun pistage.">
 <meta name="theme-color" content="#07060E">
 <link rel="icon" href="../../assets/img/favicon-64.png" type="image/png">
 <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
@@ -26,15 +26,16 @@
   </div>
   <div class="doc-title">
     <h1>Politique de confidentialité</h1>
-    <p class="meta">Nocklight · En vigueur le 30 novembre 2026 · Nom mis à jour le 1<sup>er</sup> décembre 2026 · <a href="../" lang="en" hreflang="en">English</a></p>
+    <p class="meta">Nocklight · En vigueur le 1<sup>er</sup> décembre 2026 · Ajout des alertes d'amis · <a href="../" lang="en" hreflang="en">English</a></p>
   </div>
 </header>
 
 <main id="main" class="doc">
 
 <div class="card">
-  <p><strong>En bref.</strong> Nocklight ne recueille rien à votre sujet. Il n'y a ni compte, ni outil d'analytique, ni publicité, ni pistage, et le jeu n'a aucun serveur. Votre progression reste sur votre appareil.</p>
+  <p><strong>En bref.</strong> Nocklight ne recueille rien à votre sujet, sauf si vous activez les alertes d'amis. Il n'y a ni compte, ni outil d'analytique, ni publicité, ni pistage, et le jeu n'a aucun serveur qui lui soit propre. Votre progression reste sur votre appareil.</p>
   <p>Quand vous jouez en mode Versus avec d'autres personnes, le jeu leur envoie ce dont la partie a besoin : un nom de joueur, votre archer et vos actions. Ces données vont directement aux autres joueurs par le réseau local, ou passent par le Game Center d'Apple. Rien ne nous parvient.</p>
+  <p>Les alertes d'amis restent désactivées tant que vous ne les activez pas. Quand elles sont activées, votre pseudo Game Center, votre archer et le moment de votre dernière connexion sont conservés dans iCloud d'Apple, pour que les amis qui les utilisent aussi voient que vous êtes en ligne et que vous soyez prévenu quand ils le sont. Les désactiver supprime ces renseignements.</p>
 </div>
 
 <h2>Qui est responsable</h2>
@@ -62,7 +63,18 @@
 
 <h3>En ligne</h3>
 <p>Le jeu en ligne utilise le Game Center d'Apple. Apple gère la connexion, les amis, les invitations et la recherche de partie, selon <a href="https://www.apple.com/ca/fr/legal/privacy/">la politique de confidentialité d'Apple</a>. Au début d'une partie, les autres joueurs voient votre pseudo Game Center. Nocklight reçoit le pseudo de chaque joueur et un identifiant que Game Center crée pour ce jeu, et ne s'en sert que pour placer chacun dans la partie. Pendant la partie, les mêmes données de jeu qu'à proximité transitent entre les joueurs par Game Center. Nocklight n'en garde rien après la partie et ne nous en envoie jamais rien.</p>
+<p><strong>Amis.</strong> Le hall Versus peut afficher vos amis Game Center et les personnes contre qui vous avez joué récemment, avec leur pseudo et leur photo, pour que vous puissiez les inviter. iOS vous demande la permission avant que Nocklight puisse voir votre liste d'amis; vous pouvez changer votre réponse dans Réglages ▸ Game Center ▸ Liste d'amis. La liste est lue sur votre appareil et ne nous est pas transmise. Quand vous invitez quelqu'un, c'est Game Center qui livre l'invitation.</p>
 <p>Vous pouvez vous déconnecter de Game Center dans Réglages ▸ Game Center. Un parent peut limiter les jeux multijoueurs et les demandes d'amitié dans Réglages ▸ Temps d'écran ▸ Restrictions relatives au contenu et à la confidentialité ▸ Game Center.</p>
+
+<h3>Alertes d'amis (facultatives)</h3>
+<p>Les alertes d'amis vous préviennent quand un ami prend son arc, et permettent aux amis qui les utilisent aussi de voir quand vous êtes en ligne. Elles sont désactivées par défaut. Vous les activez depuis votre bannière en haut du hall Versus, qui explique d'abord ce qu'elles conservent; iOS vous demande ensuite si Nocklight peut vous envoyer des notifications.</p>
+<p>Quand les alertes d'amis sont activées, Nocklight conserve deux petits enregistrements à votre sujet dans la base de données publique de son conteneur iCloud, un service de stockage qu'Apple exploite pour les apps (CloudKit) :</p>
+<ul>
+  <li>l'identifiant que Game Center a créé pour vous dans ce jeu, votre pseudo Game Center et l'archer que vous jouez;</li>
+  <li>si vous êtes en ligne, en partie ou absent, et le moment de votre dernière connexion. Cette information est mise à jour toutes les minutes et demie pendant que le jeu est ouvert. Quand vous ouvrez le jeu, elle note aussi que vous venez d'arriver, au plus une fois toutes les 20 minutes, ce qui prévient vos amis.</li>
+</ul>
+<p>Pour vous prévenir de l'arrivée d'un ami, iCloud conserve une demande permanente de votre appareil qui contient les identifiants Game Center de vos amis, et le service de notifications push d'Apple livre l'alerte. Les copies de Nocklight de vos amis ne consultent vos enregistrements que pour vous afficher dans leur liste d'amis. Les enregistrements de cette base peuvent être lus par Nocklight sur n'importe quel appareil, et nous pouvons les voir dans les outils pour développeurs d'Apple; nous ne nous en servons pour rien d'autre.</p>
+<p>Désactiver les alertes d'amis supprime vos enregistrements et la demande permanente. Si vous supprimez l'app pendant qu'elles sont activées, vos enregistrements restent, avec le moment de votre dernière connexion, jusqu'à ce que vous nous écriviez pour que nous les supprimions.</p>
 
 <h2>Rapports de plantage et statistiques de l'App Store</h2>
 <p>Si vous avez activé <strong>Partager avec les développeurs</strong> dans Réglages ▸ Confidentialité et sécurité ▸ Analyse et améliorations, Apple nous transmet des rapports de plantage et des statistiques d'utilisation sous une forme qui ne vous identifie pas. Nous ne nous en servons que pour trouver et corriger des problèmes. Vous pouvez désactiver cette option à tout moment au même endroit. Apple nous fournit aussi des totaux, comme les téléchargements, les ventes et les visites de la page App Store.</p>
@@ -73,11 +85,11 @@
   <li>Il ne contient aucun logiciel d'analytique, de pistage ou de publicité, et n'affiche aucune publicité.</li>
   <li>Il ne lit pas l'identifiant publicitaire et ne vous suit pas à travers les apps et les sites web d'autres entreprises.</li>
   <li>Il n'accède ni à votre position, ni à vos contacts, ni à vos photos, ni à l'appareil photo, ni au micro.</li>
-  <li>Il ne vend ni ne communique de renseignements personnels. Il n'en a aucun à vendre.</li>
+  <li>Il ne vend pas de renseignements personnels et ne les communique ni à des fins publicitaires, ni à personne d'autre qu'Apple.</li>
 </ul>
 
 <h2>Qui d'autre traite vos renseignements</h2>
-<p>Seulement Apple, pour l'App Store, les achats, Game Center, les sauvegardes et les rapports de plantage. Voir <a href="https://www.apple.com/ca/fr/legal/privacy/">la politique de confidentialité d'Apple</a>. Nocklight n'a aucun serveur et n'utilise les services d'aucune autre entreprise.</p>
+<p>Seulement Apple, pour l'App Store, les achats, Game Center, les sauvegardes et les rapports de plantage et, si vous activez les alertes d'amis, iCloud et les notifications push. Voir <a href="https://www.apple.com/ca/fr/legal/privacy/">la politique de confidentialité d'Apple</a>. Nocklight n'a aucun serveur qui lui soit propre et n'utilise les services d'aucune autre entreprise.</p>
 
 <h2>Quand vous nous écrivez</h2>
 <p>Si vous nous écrivez par courriel, nous recevons votre adresse et ce que vous choisissez d'écrire. Nous ne nous en servons que pour vous répondre et ne le gardons pas plus longtemps que nécessaire. Nous ne vous inscrivons jamais à une liste d'envoi.</p>
@@ -92,6 +104,7 @@
   <thead><tr><th>Quoi</th><th>Pourquoi</th><th>Base juridique</th></tr></thead>
   <tbody>
     <tr><td>Noms de joueur et données de jeu d'une partie multijoueur</td><td>Faire fonctionner la partie que vous avez choisi de rejoindre</td><td>Exécution d'un contrat</td></tr>
+    <tr><td>Enregistrements des alertes d'amis : identifiant de jeu, pseudo, archer, statut en ligne et dernière connexion</td><td>Montrer à vos amis que vous êtes en ligne et vous prévenir quand ils le sont</td><td>Votre consentement, donné en activant les alertes d'amis et retiré en les désactivant</td></tr>
     <tr><td>Rapports de plantage transmis par Apple</td><td>Corriger les problèmes du jeu</td><td>Votre consentement, donné dans les réglages d'iOS et révocable au même endroit</td></tr>
     <tr><td>Courriels que vous nous envoyez</td><td>Vous répondre</td><td>Notre intérêt légitime à soutenir le jeu, qui rejoint le vôtre à obtenir une réponse</td></tr>
   </tbody>
@@ -103,19 +116,20 @@
 <ul>
   <li><strong>Sur votre appareil :</strong> jusqu'à ce que vous supprimiez l'app.</li>
   <li><strong>Données multijoueurs :</strong> le temps de la partie seulement.</li>
+  <li><strong>Enregistrements des alertes d'amis :</strong> tant que les alertes sont activées. Les désactiver les supprime.</li>
   <li><strong>Courriels :</strong> le temps nécessaire pour vous répondre.</li>
   <li><strong>Achats, Game Center et rapports de plantage :</strong> conservés par Apple selon ses propres politiques.</li>
 </ul>
 
 <h2>Vos droits</h2>
 <p>Selon l'endroit où vous vivez, vous avez le droit de demander une copie de vos renseignements personnels, de les faire corriger ou supprimer, de limiter leur utilisation ou de vous y opposer, de les recevoir dans un format portable et de retirer un consentement donné. Les résidents du Québec tiennent ces droits de la Loi 25, les personnes en Europe et au Royaume-Uni du RGPD, les autres Canadiens de la LPRPDE, et les Californiens du CCPA.</p>
-<p>En pratique, tout ce que Nocklight sait se trouve sur votre appareil, sous votre contrôle. Supprimer l'app l'efface, et couper l'accès au réseau local ou vous déconnecter de Game Center empêche le jeu multijoueur de partager quoi que ce soit. Pour exercer un droit, ou pour toute question sur cette politique, écrivez à <a href="mailto:ilan@kesefplus.app">ilan@kesefplus.app</a>. Nous répondons dans un délai de 30 jours. Rien dans Nocklight ne prend de décision automatisée à votre sujet.</p>
+<p>En pratique, tout ce que Nocklight sait se trouve sur votre appareil, sous votre contrôle, sauf les enregistrements des alertes d'amis, que la désactivation des alertes supprime. Supprimer l'app efface le reste, et couper l'accès au réseau local ou vous déconnecter de Game Center empêche le jeu multijoueur de partager quoi que ce soit. Pour exercer un droit, ou pour toute question sur cette politique, écrivez à <a href="mailto:ilan@kesefplus.app">ilan@kesefplus.app</a>. Nous répondons dans un délai de 30 jours. Rien dans Nocklight ne prend de décision automatisée à votre sujet.</p>
 
 <h2>Plaintes</h2>
 <p>Si vous pensez que nous avons mal traité vos renseignements, écrivez-nous d'abord. Vous pouvez aussi porter plainte auprès d'une autorité : la Commission d'accès à l'information du Québec, le Commissariat à la protection de la vie privée du Canada, l'autorité de protection des données de votre pays dans l'Espace économique européen, ou l'Information Commissioner's Office au Royaume-Uni.</p>
 
 <h2>Enfants</h2>
-<p>Nocklight ne recueille aucun renseignement personnel, auprès de qui que ce soit, enfants compris. Un enfant qui joue en ligne en mode Versus le fait avec son propre compte Game Center, qu'un parent peut encadrer avec Temps d'écran et le Partage familial. Les achats passent par Apple, y compris « Autorisation d'achat » lorsque la famille l'utilise. Si vous pensez qu'un enfant nous a transmis des renseignements par courriel, écrivez-nous et nous les supprimerons.</p>
+<p>Nocklight ne recueille aucun renseignement personnel, auprès de qui que ce soit, enfants compris, sauf si les alertes d'amis sont activées, et alors seulement les enregistrements décrits plus haut. Un enfant qui joue en ligne en mode Versus le fait avec son propre compte Game Center, qu'un parent peut encadrer avec Temps d'écran et le Partage familial. Les achats passent par Apple, y compris « Autorisation d'achat » lorsque la famille l'utilise. Si vous pensez qu'un enfant nous a transmis des renseignements par courriel, écrivez-nous et nous les supprimerons.</p>
 
 <h2>Modifications</h2>
 <p>Quand cette politique change, la date d'entrée en vigueur ci-dessus change aussi, et le nouveau texte remplace l'ancien. Si Nocklight commence un jour à recueillir des renseignements, cette page l'indiquera avant la sortie de la mise à jour concernée, et les informations de confidentialité de l'App Store changeront en conséquence.</p>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Privacy Policy · Nocklight</title>
-<meta name="description" content="Nocklight collects no data. No accounts, no analytics, no ads, no tracking.">
+<meta name="description" content="Nocklight collects nothing unless you turn on Friend Alerts. No accounts, no analytics, no ads, no tracking.">
 <meta name="theme-color" content="#07060E">
 <link rel="icon" href="../assets/img/favicon-64.png" type="image/png">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
@@ -26,15 +26,16 @@
   </div>
   <div class="doc-title">
     <h1>Privacy Policy</h1>
-    <p class="meta">Nocklight · Effective 30 November 2026 · Name updated 1 December 2026 · <a href="fr/" lang="fr" hreflang="fr">Français</a></p>
+    <p class="meta">Nocklight · Effective 1 December 2026 · Adds Friend Alerts · <a href="fr/" lang="fr" hreflang="fr">Français</a></p>
   </div>
 </header>
 
 <main id="main" class="doc">
 
 <div class="card">
-  <p><strong>The short version.</strong> Nocklight collects nothing about you. There are no accounts, no analytics, no ads and no tracking, and the game has no servers. Your progress stays on your device.</p>
+  <p><strong>The short version.</strong> Nocklight collects nothing about you unless you turn on Friend Alerts. There are no accounts, no analytics, no ads and no tracking, and the game has no servers of its own. Your progress stays on your device.</p>
   <p>When you play Versus with other people, the game sends them what the match needs: a player name, your archer and the moves you make. It goes directly to them over the local network, or through Apple's Game Center. None of it reaches us.</p>
+  <p>Friend Alerts are off until you turn them on. While they are on, your Game Center nickname, your archer and when you were last online are kept in Apple's iCloud, so friends who also use them can see that you're online and you can be told when they are. Turning them off deletes that record.</p>
 </div>
 
 <h2>Who is responsible</h2>
@@ -62,7 +63,18 @@
 
 <h3>Online</h3>
 <p>Online play uses Apple's Game Center. Apple handles signing in, friends, invitations and matchmaking, under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. When a match starts, the other players see your Game Center nickname. Nocklight receives each player's nickname and an identifier that Game Center creates for this game, and uses them only to seat everyone in the match. During the match, the same gameplay data as in nearby play is relayed between players through Game Center. Nocklight keeps none of it after the match ends and never sends any of it to us.</p>
+<p><strong>Friends.</strong> The Versus hall can show your Game Center friends and the people you played recently, with their nicknames and photos, so you can invite them. iOS asks your permission before Nocklight can see your friends list; you can change your answer in Settings ▸ Game Center ▸ Friends List. The list is read on your device and is not sent to us. When you invite someone, Game Center delivers the invitation.</p>
 <p>You can sign out of Game Center in Settings ▸ Game Center. A parent can limit multiplayer games and friend requests in Settings ▸ Screen Time ▸ Content &amp; Privacy Restrictions ▸ Game Center.</p>
+
+<h3>Friend Alerts (optional)</h3>
+<p>Friend Alerts tell you when a friend picks up a bow, and let friends who also use them see when you're online. They are off by default. You turn them on from your banner at the top of the Versus hall, which first explains what they store; iOS then asks whether Nocklight may send you notifications.</p>
+<p>While Friend Alerts are on, Nocklight keeps two small records about you in the public database of its iCloud container, a storage service Apple runs for apps (CloudKit):</p>
+<ul>
+  <li>the identifier Game Center created for you in this game, your Game Center nickname and the archer you play;</li>
+  <li>whether you are online, in a match or away, and when you were last online. This is refreshed every minute and a half while the game is open. When you open the game it also notes that you have just arrived, at most once every 20 minutes, which is what alerts your friends.</li>
+</ul>
+<p>To alert you when a friend arrives, iCloud keeps a standing request from your device that lists the Game Center identifiers of your friends, and Apple's push notification service delivers the alert. Your friends' copies of Nocklight look up your records only to show you in their friends list. Records in this database can be read by Nocklight on any device, and we can see them in Apple's developer tools; we don't use them for anything else.</p>
+<p>Turning Friend Alerts off deletes your records and the standing request. If you delete the app while they are on, your records stay, showing when you were last online, until you write to us and we delete them.</p>
 
 <h2>Crash reports and App Store statistics</h2>
 <p>If you have turned on <strong>Share With App Developers</strong> in Settings ▸ Privacy &amp; Security ▸ Analytics &amp; Improvements, Apple shares crash reports and usage statistics with us in a form that does not identify you. We use them only to find and fix problems. You can turn this off at any time in the same place. Apple also gives us totals such as downloads, sales and visits to the App Store page.</p>
@@ -73,11 +85,11 @@
   <li>It contains no analytics, tracking or advertising software, and shows no ads.</li>
   <li>It does not read the advertising identifier and does not track you across other companies' apps and websites.</li>
   <li>It does not access your location, contacts, photos, camera or microphone.</li>
-  <li>It does not sell or share personal information. It has none to sell.</li>
+  <li>It does not sell personal information, or share it for advertising or with anyone other than Apple.</li>
 </ul>
 
 <h2>Who else handles your information</h2>
-<p>Only Apple, for the App Store, purchases, Game Center, backups and crash reports. See <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. Nocklight has no servers of its own and uses no other company's services.</p>
+<p>Only Apple, for the App Store, purchases, Game Center, backups and crash reports, and, if you turn on Friend Alerts, iCloud and push notifications. See <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>. Nocklight has no servers of its own and uses no other company's services.</p>
 
 <h2>When you write to us</h2>
 <p>If you email us, we receive your email address and whatever you choose to write. We use it only to answer you and keep it no longer than we need to. We never add you to a mailing list.</p>
@@ -92,6 +104,7 @@
   <thead><tr><th>What</th><th>Why</th><th>Legal basis</th></tr></thead>
   <tbody>
     <tr><td>Player names and gameplay data in a multiplayer match</td><td>To run the match you chose to join</td><td>Performance of a contract</td></tr>
+    <tr><td>Friend Alerts records: game identifier, nickname, archer, online status and when you were last online</td><td>To show friends that you're online and to alert you when they are</td><td>Your consent, given when you turn Friend Alerts on and withdrawn by turning them off</td></tr>
     <tr><td>Crash reports shared by Apple</td><td>To fix problems in the game</td><td>Your consent, given in iOS settings and withdrawable there</td></tr>
     <tr><td>Emails you send us</td><td>To answer you</td><td>Our legitimate interest in supporting the game, which matches yours in getting an answer</td></tr>
   </tbody>
@@ -103,19 +116,20 @@
 <ul>
   <li><strong>On your device:</strong> until you delete the app.</li>
   <li><strong>Multiplayer data:</strong> only for as long as the match lasts.</li>
+  <li><strong>Friend Alerts records:</strong> while Friend Alerts are on. Turning them off deletes them.</li>
   <li><strong>Emails:</strong> as long as we need them to answer you.</li>
   <li><strong>Purchases, Game Center and crash reports:</strong> kept by Apple under its own policies.</li>
 </ul>
 
 <h2>Your rights</h2>
 <p>Depending on where you live, you have the right to ask for a copy of your personal information, to correct it, to have it deleted, to restrict or object to how it is used, to receive it in a portable format, and to withdraw consent you gave earlier. Quebec residents have these rights under Law 25, people in Europe and the UK under the GDPR, other Canadians under PIPEDA, and Californians under the CCPA.</p>
-<p>In practice, everything Nocklight knows is on your device and under your control. Deleting the app erases it, and turning off Local Network access or signing out of Game Center stops multiplayer from sharing anything. To exercise a right, or to ask about anything here, write to <a href="mailto:ilan@kesefplus.app">ilan@kesefplus.app</a>. We answer within 30 days. Nothing in Nocklight makes automated decisions about you.</p>
+<p>In practice, everything Nocklight knows is on your device and under your control, apart from the Friend Alerts records, which turning Friend Alerts off deletes. Deleting the app erases the rest, and turning off Local Network access or signing out of Game Center stops multiplayer from sharing anything. To exercise a right, or to ask about anything here, write to <a href="mailto:ilan@kesefplus.app">ilan@kesefplus.app</a>. We answer within 30 days. Nothing in Nocklight makes automated decisions about you.</p>
 
 <h2>Complaints</h2>
 <p>If you think we have handled your information badly, please write to us first. You can also complain to a regulator: the Commission d'accès à l'information du Québec, the Office of the Privacy Commissioner of Canada, your national data protection authority in the European Economic Area, or the Information Commissioner's Office in the United Kingdom.</p>
 
 <h2>Children</h2>
-<p>Nocklight collects no personal information from anyone, children included. A child who plays Versus online does so through their own Game Center account, which a parent can control with Screen Time and Family Sharing. Purchases go through Apple, including Ask to Buy where a family uses it. If you believe a child has sent us information by email, write to us and we will delete it.</p>
+<p>Nocklight collects no personal information from anyone, children included, unless Friend Alerts are turned on, and then only the records described above. A child who plays Versus online does so through their own Game Center account, which a parent can control with Screen Time and Family Sharing. Purchases go through Apple, including Ask to Buy where a family uses it. If you believe a child has sent us information by email, write to us and we will delete it.</p>
 
 <h2>Changes</h2>
 <p>When this policy changes, the effective date above changes with it, and the new text replaces the old. If Nocklight ever starts collecting information, this page will say so before the update that does it is released, and the privacy details on the App Store will change with it.</p>
