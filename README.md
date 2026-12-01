@@ -1,7 +1,7 @@
-# dawnstring-site
+# nocklight-site
 
-The public website for **Dawnstring** (iOS, bundle `dev.ilanuzan.dawnstring`), served by GitHub Pages from `main` at
-https://ilan-uzan.github.io/dawnstring-site/
+The public website for **Nocklight** (iOS, bundle `dev.ilanuzan.dawnstring`), served by GitHub Pages from `main` at
+https://ilan-uzan.github.io/nocklight-site/
 
 | Path | What | Used by |
 |---|---|---|
